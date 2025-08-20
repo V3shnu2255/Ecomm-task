@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OTP Verification</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="otp-container">
+    <h2>OTP Verification</h2>
+    <p>Please enter the 6-digit OTP </p>
+    
+    <form action="verify-otp.php" method="POST">
+      <div class="otp-inputs">
+        <input type="text" name="digit1" maxlength="1" pattern="[0-9]" required>
+        <input type="text" name="digit2" maxlength="1" pattern="[0-9]" required>
+        <input type="text" name="digit3" maxlength="1" pattern="[0-9]" required>
+        <input type="text" name="digit4" maxlength="1" pattern="[0-9]" required>
+        <input type="text" name="digit5" maxlength="1" pattern="[0-9]" required>
+        <input type="text" name="digit6" maxlength="1" pattern="[0-9]" required>
+      </div>
+      <button type="submit">Verify OTP</button>
+    </form>
+    
+    <p class="resend">Didn’t receive the OTP? <a href="#">Resend</a></p>
+  </div>
+</body>
+</html>
